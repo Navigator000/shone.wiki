@@ -1,0 +1,2 @@
+We prefer highly modular files where each file is a feature with a very limited amount of code. Anyone should be able to fork our repo, look for a feature, and tinker with it easily, like a global settings panel!
+shone should **not** just be beautiful and functional for the end-user, it should also be modular and fun to look around and tinker with for developers and potential future contributors. If you wish to contribute, please keep that philosophy in mind.
